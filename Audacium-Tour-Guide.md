@@ -3,14 +3,14 @@ There are many links on this page (highlighted in blue). Click the links to go t
 
 Also remember that the Screenshot of Audacium on the front page is clickable. Clicking on a feature will take you to the place in the Manual that describes that feature.
 ## Contents
-* Record, Play and Edit - the basics of Audacium
-* Saving your work - audio formats
-* Customizing Audacium - themes, colors, preferences, layout and plug-in extensions
-* Faster ways to do things - shortcuts and Macros
-* Changing the loudness of your audio - fades, Amplify, pan and gain
-* Noise in your audio - reducing, adding, fine tuning
-* Navigation and changing speed and pitch
-* Lots of things you might not know Audacium could do
+* [Record, Play, and Edit - The basics of Audacium](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide#record-play-and-edit---the-basics-of-audacium)
+* [Saving your work - audio formats](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide#saving-your-work---audio-formats)
+* [Faster ways to do things - shortcuts and Macros](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide#faster-ways-to-do-things---shortcuts-and-macros)
+* [Changing the loudness of your audio - fades, Amplify, pan and gain](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide#changing-the-loudness-of-your-audio---fades-amplify-pan-and-gain)
+* [Noise in your audio - reducing, adding, fine tuning](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide#noise-in-your-audio---reducing-adding-fine-tuning)
+* [Navigation and changing speed and pitch](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide#navigation-and-changing-speed-and-pitch)
+* [Lots of things you might not know Audacium could do](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide#lots-of-things-you-might-not-know-audacium-could-do)
+
 
 ## Record, Play and Edit - the basics of Audacium
 Audacium can Play The Play button Record The Record button and edit audio. To play or record, click on the button on the toolbar:
