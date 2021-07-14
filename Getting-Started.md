@@ -1,6 +1,3 @@
-# Getting Started
-
-
 ## Welcome to the "Getting Started" quick help guide for Audacium.
 ## Get back here any time by clicking Help > Quick Help in the Audacium application (if we changed that yet :) ).
 
