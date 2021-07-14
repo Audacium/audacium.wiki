@@ -11,9 +11,9 @@ Learn how to:
 * export to an MP3 or other audio file
 * burn to a CD
 
-See also the Audacium Tour Guide for a quick tour of selected features of Audacium.
+See also the [Audacium Tour Guide](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide) for a quick tour of selected features of Audacium.
 For a detailed reference guide to all the Audacium menus and controls, click here or Help > Manual in the Audacium application.
 Questions? Visit our Frequently Asked Questions (FAQ) for answers to many everyday issues.
 
 Links
->  Audacity Tour Guide
+>  [Audacium Tour Guide](https://github.com/SartoxOnlyGNU/audacium/wiki/Audacium-Tour-Guide)
