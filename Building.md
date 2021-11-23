@@ -99,7 +99,7 @@ $ sudo apt install -y build-essential cmake git python3-pip libgtk2.0-dev libaso
    
    ```
    $ mkdir build && cd build
-   $ cmake -G "Unix Makefiles" -Daudacity_use_ffmpeg=loaded ../audacium
+   $ cmake -G "Unix Makefiles" -Daudacity_use_ffmpeg=loaded ../../audacium
    ```
    By default, Debug build will be configured. To change that, pass the `-DCMAKE_BUILD_TYPE=Release` argument to the `cmake` command.
 
