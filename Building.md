@@ -86,7 +86,7 @@ Those steps are only required for first-time builds.
 
 ## Linux
 
-We use GCC 9, but any C++17 compliant compiler should work.
+We use GCC 11, but any C++17 compliant compiler should work.
 
 On Debian or Ubuntu, you can install everything required using the following commands :
 
@@ -98,10 +98,9 @@ $ sudo apt install -y build-essential cmake git python3-pip libgtk2.0-dev libaso
 1. Configure Audacium using CMake.
    
    ```
-   $ mkdir build && cd build
-   $ cmake -G "Unix Makefiles" -Daudacity_use_ffmpeg=loaded ../../audacium
+   $ ./configure.sh
    ```
-   By default, Debug build will be configured. To change that, pass the `-DCMAKE_BUILD_TYPE=Release` argument to the `cmake` command.
+   By default, Debug build will be configured. To change that, pass the `-DCMAKE_BUILD_TYPE=Release` argument to the `cmake` command inside the `configure.sh` script.
 
 2. Build Audacium.
    
