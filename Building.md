@@ -117,13 +117,6 @@ $ sudo apt install -y build-essential cmake git python3-pip libgtk2.0-dev libaso
    $ ./audacium
    ```
 
-4. Install Audacium.
-   
-   ```
-   $ cd <build directory>
-   $ sudo make install
-   ```
-
 ## Advanced
 
 ### CMake options
