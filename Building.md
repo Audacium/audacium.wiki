@@ -146,7 +146,7 @@ $ cmake -G "Unix Makefiles" \
 There are a few librairies that are integrated into Audacium though :
 
 1. **wxWidgets** : While Audacium on **Linux** uses vanilla version of wxWidgets, we **require** that version **3.1.3** is used. This version is not available in most of the distributions.
-2. **portaudio-v19** : Audacium currently uses [some private APIs](https://github.com/audacity/audacity/issues/871), so using system portaudio is not yet possible.
+2. **portaudio-v19** : Audacium currently uses some custom patches, so using system portaudio is not yet possible.
 3. **vamp-host-sdk** : Development packages are not available in Ubuntu 20.04.
 4. **libnyquist** & **portmixer** : Libraries are not available in Ubuntu 20.04.
 5. **sqlite3** & **libsmbs** : Libraries are very outdated in Ubuntu 20.04.
