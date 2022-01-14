@@ -73,7 +73,7 @@ Alternatively, you can use **CLion**. If you chose to do so, open the directory 
    At the moment we only support **x86_64** builds. It is possible to build using AppleSilicon hardware but **mad** and **id3tag** should be disabled like so :
 
    ```
-   $ cmake -GXCode -T buildsystem=1 -Daudacity_use_mad=off -Daudacity_use_id3tag=off ../audacium
+   $ cmake -GXcode -T buildsystem=1 -Daudacity_use_mad=off -Daudacity_use_id3tag=off ../audacium
    ```
 
 2. Open the Audacium XCode project, then build using the IDE.
