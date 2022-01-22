@@ -102,13 +102,19 @@ $ sudo apt install -y build-essential cmake git python3-pip libgtk2.0-dev libaso
    ```
    By default, Debug build will be configured. To change that, pass the `-DCMAKE_BUILD_TYPE=Release` argument to the `cmake` command inside the `configure.sh` script.
 
-2. Build Audacium.
+2. Go to the builds folder.
+
+   ```
+   $ cd builds
+   ```
+
+3. Build Audacium.
    
    ```
    $ make -j`nproc`
    ```
 
-3. Test the build. 
+4. Test the build. 
    
    Adding a "Portable Settings" folder allows Audacium to ignore the settings of any existing Audacium installation.
    ```
